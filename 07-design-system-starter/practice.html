@@ -3,7 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Week 07 practice</title>
+    <title>Website</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -20,25 +23,25 @@
         </a>
         
         <div class="flex items-center">
-          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-extrabold text-black no-underline" href="#">
+          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-medium text-black no-underline" href="#">
             <!-- 4 links will go to corresponding sections -->
             Ask an Expert
           </a>
           
-          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-extrabold text-black no-underline" href="#">
+          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-medium text-black no-underline" href="#">
             Book a Test
           </a>
           
-          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-extrabold text-black no-underline" href="#">
+          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-medium text-black no-underline" href="#">
             A Personal Testing Kit
           </a>
           
-          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-extrabold text-black no-underline" href="#">
+          <a class="inline-block bg-transparent px-6 py-2.5 font-display font-medium text-black no-underline" href="#">
             About Us
           </a>
 
           <!-- https://flowbite.com/docs/forms/search-input/ -->
-           <!-- https://v2.tailwindcss.com/docs/gradient-color-stops -->
+          <!-- https://v2.tailwindcss.com/docs/gradient-color-stops -->
           <form class="max-w-md mx-auto">   
               <label for="search" class="block mb-2.5 text-sm font-medium text-heading sr-only ">
                 Search
@@ -62,17 +65,38 @@
       <body>
         <section class="bg-Cream py-12 px-12">
           <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-          <div class="max-w-lg text-left">
-            <p class="font-display text- font-extrabold text-black mb-2">
-              An extension like no other
-            </p>
-            <h1 class="font-display text-4xl font-extrabold text-black mb-4">
-              A New Light <span class="text-black block">on all websites</span>
-      </h1>
-            </h1>
+            <div class="max-w-lg text-left">
+              <p class="font-display text-link font-bold italic text-Sky-Blue mb-2">
+                • An extension like no other
+              </p>
 
-            <div
+              <h1 class="font-display text-h1 font-bold italic text-gradient-to-r from-Hyper-Blue to-Purple-2 mb-4">
+                <!-- ai -->
+                <span class="bg-gradient-to-r from-Hyper-Blue to-Purple-2 bg-clip-text text-transparent inline-block">
+                  A New Light
+                </span>
 
+                <span class="text-black font-bold not-italic block">
+                  on all websites
+                </span>
+              </h1>
+
+              <p class="font-display text-subtitle text-Bla mb-6">
+                An extension built for all your needs. Every page the way you want.
+              </p>
+
+              <button class="bg-gradient-to-r from-Hyper-Blue to-Purple-2 text-white font-display font-bold py-3 px-6 rounded-full hover:from-Purple-2 hover:to-Hyper-Blue transition duration-300">
+                Add to browser
+              </button>
+
+              <h3 class="font-display flex-direction-row text-subtitle font-light text-Black mt-4">
+                <ol>
+                  <li>Designers </li>
+                  <li>Developers</li>
+                  <li>Managers  </li>
+                </ol>
+              </h3>
+            </div>
           </div>
         </section>
       </body>

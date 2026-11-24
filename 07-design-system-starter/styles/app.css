@@ -19,10 +19,6 @@
    --color-Yellow:           #EEBF10;
    --color-Grey:             #565656;
 
-   --font-size-Title:    4rem;
-   --font-size-Subtitle: 1.5rem;
-   --font-size-Link:     1rem;
-
    --spacing-1: 0.25rem;
    --spacing-2: 0.5rem;
    --spacing-3: 0.75rem;
@@ -32,4 +28,7 @@
    --spacing-7: 4rem;
    --spacing-8: 8rem;
 
+   --text-h1: 4rem;
+   --text-h2: 3rem;
+   --text-h3: 2rem;
 }
