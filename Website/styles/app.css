@@ -21,18 +21,18 @@
    --color-Green:            #69A267;
    --color-Red:              #A26769;
 
-   --spacing-1: 0.25rem; 4px
-   --spacing-2: 0.5rem;  8px
-   --spacing-3: 0.75rem; 12px
-   --spacing-4: 1rem;    16px
-   --spacing-5: 1.5rem;  24px
-   --spacing-6: 2rem;    32px
-   --spacing-7: 4rem;    64px
-   --spacing-8: 8rem;    128px
+   --spacing-1: 0.25rem;
+   --spacing-2: 0.5rem;
+   --spacing-3: 0.75rem;
+   --spacing-4: 1rem;
+   --spacing-5: 1.5rem;
+   --spacing-6: 2rem;
+   --spacing-7: 4rem;
+   --spacing-8: 8rem;
 
-   --text-h1: 4rem;      64px
-   --text-h2: 3rem;      48px
-   --text-h3: 2rem;      32px
-   --text-h4: 1.5rem;    24px
-   --text-h5: 1rem;      16px
+   --text-h1: 4rem;
+   --text-h2: 3rem;
+   --text-h3: 2rem;
+   --text-h4: 1.5rem;
+   --text-h5: 1rem;
 }
