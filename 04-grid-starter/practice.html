@@ -10,58 +10,248 @@
     <link rel="stylesheet" href="assets/app.css" />
   </head>
 
-  <body class="bg-paper font-sans leading-relaxed mx-150 text-ink">
+  <body class="bg-paper font-sans leading-relaxed mx-auto max-w-5xl space-y-12 px-5 py-10 text-ink">
     <div class="grid h-80 grid-cols-[10rem_1fr_10rem] grid-rows-[auto_1fr_auto] gap-2">
-      <header class="col-span-3 bg-ink-deep p-3 text-on-dark">Header</header>
-      <nav class="bg-lime p-3 text-on-light">Nav</nav>
-      <main class="bg-green p-3 text-on-light">Main</main>
-      <aside class="bg-pink p-3 text-on-light">Aside</aside>
-      <footer class="col-span-3 bg-ink-deep p-3 text-on-dark">Footer</footer>
+      <header class="col-span-3 bg-ink-deep p-3 text-on-dark">
+        Header
+      </header>
+
+      <nav class="bg-lime p-3 text-on-light">
+        Nav
+      </nav>
+
+      <main class="bg-green p-3 text-on-light">
+        Main
+      </main>
+
+      <aside class="bg-pink p-3 text-on-light">
+        Aside
+      </aside>
+
+      <footer class="col-span-3 bg-ink-deep p-3 text-on-dark">
+        Footer
+      </footer>
     </div>
 
     <div class="grid grid-flow-dense auto-rows-[5rem] grid-cols-4 gap-2">
-      <div class="col-span-2 row-span-2 bg-green p-2 text-on-light">1</div>
-      <div class="bg-lime p-2 text-on-light">2</div>
-      <div class="bg-pink p-2 text-on-light">3</div>
-      <div class="row-span-2 bg-lime p-2 text-on-light">4</div>
-      <div class="col-span-2 bg-pink p-2 text-on-light">5</div>
-      <div class="bg-green p-2 text-on-light">6</div>
-      <div class="col-span-2 bg-green p-2 text-on-light">7</div>
-      <div class="bg-pink p-2 text-on-light">8</div>
-      <div class="col-span-2 bg-lime p-2 text-on-light">9</div>
+      <div class="col-span-2 row-span-2 bg-green p-2 text-on-light">
+        1
+      </div>
+
+      <div class="bg-lime p-2 text-on-light">
+        2
+      </div>
+
+      <div class="bg-pink p-2 text-on-light">
+        3
+      </div>
+
+      <div class="row-span-2 bg-lime p-2 text-on-light">
+        4
+      </div>
+
+      <div class="col-span-2 bg-pink p-2 text-on-light">
+        5
+      </div>
+
+      <div class="bg-green p-2 text-on-light">
+        6
+      </div>
+
+      <div class="col-span-2 bg-green p-2 text-on-light">
+        7
+      </div>
+
+      <div class="bg-pink p-2 text-on-light">
+        8
+      </div>
+
+      <div class="col-span-2 bg-lime p-2 text-on-light">
+        9
+      </div>
     </div>
 
     <div class="grid grid-cols-3 items-center gap-4">
       <div class="border-(length:--rule) border-ink bg-paper p-6">
-        <h3 class="font-bold">Drop-in</h3>
-        <p>Free</p>
+        <h3 class="font-bold">
+          Drop-in
+        </h3>
+
+        <p>
+          Free
+        </p>
       </div>
 
       <div class="bg-ink-deep p-10 text-on-dark">
-        <h3 class="font-bold">Plan</h3>
-        <p>Free, with an adviser</p>
+        <h3 class="font-bold">
+          Plan
+        </h3>
+
+        <p>
+          Free, with an adviser
+        </p>
       </div>
 
       <div class="border-(length:--rule) border-ink bg-paper p-6">
-        <h3 class="font-bold">Group</h3>
-        <p>Free</p>
+        <h3 class="font-bold">
+          Group
+        </h3>
+
+        <p>
+          Free
+        </p>
       </div>
     </div>
 
     <form class="grid grid-cols-2 gap-4">
-      <label class="flex flex-col gap-1">First name
+      <label class="flex flex-col gap-1">
+        First name
         <input class="border-(length:--rule) border-ink bg-paper p-2" />
       </label>
 
-      <label class="flex flex-col gap-1">Last name
+      <label class="flex flex-col gap-1">
+        Last name
         <input class="border-(length:--rule) border-ink bg-paper p-2" />
       </label>
 
-      <label class="col-span-2 flex flex-col gap-1">Email
+      <label class="col-span-2 flex flex-col gap-1">
+        Email
         <input class="border-(length:--rule) border-ink bg-paper p-2" />
       </label>
 
-      <button class="col-span-2 bg-green p-3 font-bold text-on-light">Send</button>
+      <button class="col-span-2 bg-green p-3 font-bold text-on-light">
+        Send
+      </button>
     </form>
+
+    <section aria-labelledby="advisers-heading">
+      <h2 id="advisers-heading" class="mb-4 font-display text-h2 font-extrabold">
+        Adviser
+      </h2>
+
+      <div class="grid grid-cols-3 gap-4">
+        <div class="border-(length:--rule) border-ink bg-paper p-5">
+          <h3 class="font-display text-lg font-bold">
+            Sarah
+          </h3>
+
+          <p>
+            Study skills adviser
+          </p>
+        </div>
+
+        <div class="border-(length:--rule) border-ink bg-paper p-5">
+          <h3 class="font-display text-lg font-bold">
+            David
+          </h3>
+
+          <p>
+            Assistive tech specialist
+          </p>
+        </div>
+
+        <div class="border-(length:--rule) border-ink bg-paper p-5">
+          <h3 class="font-display text-lg font-bold">
+            Niamh
+          </h3>
+
+          <p>
+            Wellbeing coordinator
+          </p>
+        </div>
+
+        <div class="col-span-3 bg-ink-deep p-4 text-center font-display font-bold text-on-dark">
+          Book an appointment
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="timetable-heading">
+      <h2 id="timetable-heading" class="mb-4 font-display text-h2 font-extrabold">
+        Weekly Support Timetable
+      </h2>
+
+      <div class="grid grid-cols-4 gap-4">
+        <div class="col-span-full border-(length:--rule) border-ink bg-lime p-3 text-center font-display font-bold text-on-light">
+          All drop-ins are free and open to every student
+        </div>
+
+        <div class="flex flex-col gap-3 border-(length:--rule) border-ink bg-paper p-4">
+          <h3 class="font-display text-lg font-bold">
+            Monday
+          </h3>
+
+          <ul class="list-none space-y-2 pl-0">
+            <li>
+              10:00 &ndash; Co-working
+            </li>
+
+            <li>
+              14:00 &ndash; Tech clinic
+            </li>
+          </ul>
+
+          <a href="#" class="mt-auto font-bold text-link underline">
+            Book a place
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-3 border-(length:--rule) border-ink bg-paper p-4">
+          <h3 class="font-display text-lg font-bold">
+            Tuesday
+          </h3>
+          
+          <ul class="list-none space-y-2 pl-0">
+            <li>
+              11:00 &ndash; Adviser chat
+            </li>
+
+            <li>
+              15:00 &ndash; Online drop-in
+            </li>
+          </ul>
+
+          <a href="#" class="mt-auto font-bold text-link underline">
+            Book a place
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-3 border-(length:--rule) border-ink bg-paper p-4">
+          <h3 class="font-display text-lg font-bold">
+            Wednesday
+          </h3>
+
+          <ul class="list-none space-y-2 pl-0">
+            <li>
+              12:00 &ndash; Quiet study
+            </li>
+          </ul>
+
+          <a href="#" class="mt-auto font-bold text-link underline">
+            Book a place
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-3 border-(length:--rule) border-ink bg-paper p-4">
+          <h3 class="font-display text-lg font-bold">
+            Thursday
+          </h3>
+
+          <ul class="list-none space-y-2 pl-0">
+            <li>
+              09:30 &ndash; Exam prep
+            </li>
+
+            <li>
+              13:00 &ndash; Peer group
+            </li>
+          </ul>
+
+          <a href="#" class="mt-auto font-bold text-link underline">
+            Book a place
+          </a>
+        </div>
+      </div>
+    </section>
   </body>
 </html>
