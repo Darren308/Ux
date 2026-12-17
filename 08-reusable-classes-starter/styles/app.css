@@ -46,6 +46,7 @@
     @apply inline-block cursor-pointer border-(length:--rule) border-ink bg-transparent px-6 py-2.5 font-display font-extrabold text-ink no-underline transition-colors duration-120 hover:border-link hover:bg-ink-deep hover:text-on-dark focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-link active:bg-ink motion-reduce:transition-none;
   }
 
+
   .card {
     @apply btn p-4;
   }
