@@ -21,10 +21,7 @@
     <header class="relative bg-beige">
       <div class="mx-auto flex min-h-[90px] max-w-[1440px] items-center justify-between px-size-6 py-size-3 lg:px-size-7">
         <button type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded border-(length:--rule) border-rich-purple text-rich-purple hover:bg-cream lg:hidden">
-          <span class="sr-only">
-            Toggle menu
-          </span>
-
+          <span class="sr-only">Toggle menu</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-5 w-5" aria-hidden="true">
             <path d="M4 6h16M4 12h16M4 18h16" />
           </svg>
@@ -33,28 +30,95 @@
         <a href="index.html" class="flex items-center gap-2 font-display text-2xl leading-tight font-semibold text-rich-purple no-underline lg:order-first">
           <img src="images/logo.png" alt="" width="60" height="60" />
           <span class="text-center">
-            A New<br />Light
+            A New<br class="hidden lg:inline" /> Light
           </span>
         </a>
 
-        <nav id="nav-panel" aria-label="Primary" class="absolute top-full right-0 left-0 z-50 hidden flex-col gap-2 border-t-(length:--rule) border-light-purple bg-beige px-size-6 py-size-4 shadow-lg lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none">
-          <a href="#" class="py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
-            Ask an expert
-          </a>
+        <nav id="nav-panel" aria-label="Primary" class="absolute top-full right-0 left-0 z-50 hidden flex-col border-t-(length:--rule) border-light-purple bg-beige shadow-lg lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none">
+          <div class="flex flex-col gap-4 border-b border-rich-purple/30 px-6 py-5 lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:p-0">
+            <a href="index.html" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:hidden">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="currentColor" aria-hidden="true">
+                <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
+              </svg>
+              <span>Home</span>
+            </a>
 
-          <a href="#" class="py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+            <button type="button" id="dark-mode-toggle" aria-pressed="false" class="inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border-(length:--rule) border-rich-purple bg-cream px-4 text-sm font-semibold text-rich-purple hover:bg-yellow">
+              <span id="dark-mode-label">Dark mode</span>
+            </button>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:gap-0 lg:py-1 lg:text-base lg:font-semibold">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0 lg:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="9" r="3" />
+                <path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5" />
+                <path d="M15 6h5v4h-3l-2 2V6z" />
+              </svg>
+              <span>Ask an Expert</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:gap-0 lg:py-1 lg:text-base lg:font-semibold">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0 lg:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="4" width="12" height="16" rx="2" />
+                <path d="M9 4h6v2H9zM9 10h6M9 14h6" />
+              </svg>
+              <span>Personal Testing Kit</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:hidden">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
+              </svg>
+              <span>You</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:hidden">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h16l-1.5 9h-13L4 10z" />
+                <path d="M9 10l2-5M15 10l-2-5" />
+              </svg>
+              <span>Your Orders</span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-4 px-6 py-5 lg:hidden">
+            <p class="text-lg font-semibold text-rich-purple">Explore</p>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="9" r="3" />
+                <path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5" />
+                <path d="M15 6h5v4h-3l-2 2V6z" />
+              </svg>
+              <span>Our Users</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="4" width="12" height="16" rx="2" />
+                <path d="M9 4h6v2H9zM9 10h6M9 14h6" />
+              </svg>
+              <span>Font</span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
+              </svg>
+              <span>Colour Blindness</span>
+            </a>
+          </div>
+
+          <a href="#" class="hidden py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:inline">
             Book a Test
           </a>
 
-          <a href="#" class="py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
-            Personal Testing Kit
+          <a href="#" class="hidden py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:inline">
+            About
           </a>
 
-          <a href="#" class="py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
-            About
-          </a>  
-
-          <a href="#" class="btn w-fit bg-purple-grad text-base font-semibold text-on-dark hover:bg-rich-purple hover:text-on-dark active:bg-purple-2">
+          <a href="#" class="btn hidden w-fit bg-purple-grad text-base font-semibold text-on-dark hover:bg-rich-purple hover:text-on-dark active:bg-purple-2 lg:inline-flex">
             Get the Extension &rarr;
           </a>
         </nav>
@@ -85,7 +149,7 @@
               Add to your browser &rarr;
             </a>
 
-            <ul class="flex flex-wrap items-center gap-x-6 gap-y-3 pt-size-2 text-base font-medium text-rich-purple">
+            <ul class="flex flex-wrap items-center gap-x-3 sm:text-base gap-y-2 pt-size-2 text-xs sm:gap-x-6 font-medium text-rich-purple">
               <li class="flex items-center gap-2">
                 <svg viewBox="0 0 24 24" class="h-5 w-5 shrink-0 fill-purple-2" aria-hidden="true">
                   <circle cx="12" cy="12" r="10" />
@@ -150,7 +214,7 @@
             </div>
           </div>
 
-          <div class="absolute right-0 -bottom-6 z-10 w-[290px] rounded-2xl border border-light-purple bg-white p-4 shadow-lg sm:w-[320px] lg:-top-2 lg:-right-6 lg:bottom-auto">
+          <div class="absolute right-0 -bottom-6 z-10 w-[230px] rounded-2xl border border-light-purple bg-white p-3 shadow-lg sm:w-[320px] lg:-top-2 lg:-right-6 lg:bottom-auto">
             <div class="flex items-center justify-between border-b border-light-purple/40 pb-3">
               <div class="flex items-center gap-2 font-display text-sm leading-tight font-semibold text-rich-purple">
                 <img src="images/logo.png" alt="" width="28" height="28" />
@@ -215,7 +279,7 @@
             </span>
 
             <div class="flex items-center gap-2" aria-hidden="true">
-              <span class="text-base (16px)">
+              <span class="text-base">
                 A
               </span>
 
@@ -240,38 +304,251 @@
           </div>
         </div>
       </section>
+
+      <section class="bg-beige">
+        <div class="mx-auto flex max-w-[1440px] flex-col gap-size-6 px-size-4 py-size-7 lg:px-size-7">
+          <div class="grid gap-size-5 lg:grid-cols-2 lg:items-end lg:gap-size-7">
+            <div class="flex flex-col gap-size-3">
+              <p class="font-display text-sm font-medium tracking-widest text-rich-purple uppercase">
+                One web. Your way
+              </p>
+
+              <h2 class="font-display text-3xl leading-tight font-bold text-rich-purple sm:text-4xl lg:text-5xl">
+                The web should<br class="hidden lg:block" /> work for
+                <span class="font-semibold text-purple-grad italic">
+                  every
+                </span><br class="hidden lg:block"/>
+                pair of eyes
+              </h2>
+            </div>
+
+            <div class="flex flex-col items-start gap-size-3 lg:pb-1">
+              <p class="max-w-lg text-base font-normal leading-relaxed text-rich-purple">
+                Visual impairments are personal. Your way of seeing should be, too. A New Light gives you simple tools to make the web feel right &mdash; on any site, at any time.
+              </p>
+
+              <a href="#" class="font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+                Why we built A New Light &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="mx-auto flex min-h-[150px] max-w-[1136px] flex-col gap-6 rounded-[20px] bg-rich-purple px-8 py-4 text-white lg:flex-row lg:items-center lg:justify-between lg:py-2.5">
+            <div class="flex items-center gap-6">
+              <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-yellow text-rich-purple" aria-hidden="true">
+                <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="14" rx="2" />
+                  <path d="M3 9h18" />
+                  <path d="M8 21h8" />
+                  <path d="M12 18v3" />
+                </svg>
+              </div>
+
+              <div class="flex flex-col gap-1">
+                <p class="font-display text-sm font-semibold tracking-wider text-yellow uppercase">
+                  Set it once
+                </p>
+                <p class="font-display text-2xl leading-snug font-bold text-white">
+                  Your view follows you<br class="hidden sm:block" /> across the web.
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-3 divide-x divide-light-purple/30 rounded-xl border border-light-purple/40">
+              <div class="flex flex-col gap-1 px-3 py-3 sm:px-6 sm:py-4">
+                <span class="font-display text-base font-bold text-yellow sm:text-xl">
+                  01
+                </span>
+
+                <span class="font-display text-xs font-bold text-white sm:text-lg">
+                  Any website
+                </span>
+              </div>
+
+              <div class="flex flex-col gap-1 px-3 py-3 sm:px-6 sm:py-4">
+                <span class="font-display text-base font-bold text-yellow sm:text-xl">
+                  02
+                </span>
+
+                <span class="font-display text-xs font-bold text-white sm:text-lg">
+                  Adjust anytime
+                </span>
+              </div>
+
+              <div class="flex flex-col gap-1 px-3 py-3 sm:px-6 sm:py-4">
+                <span class="font-display text-base font-bold text-yellow sm:text-xl">
+                  03
+                </span>
+
+                <span class="font-display text-xs font-bold text-white sm:text-lg">
+                  You stay in control
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="mx-auto grid max-w-[1143px] gap-6 lg:grid-cols-3">
+            <article class="flex gap-5 p-6 lg:min-h-[370px] lg:p-8 flex-col justify-between rounded-2xl border border-light-purple/40 bg-white">
+              <div class="flex items-center justify-between">
+                <div class="flex h-[55px] w-[55px] shrink-0 items-center justify-center rounded-full bg-yellow text-rich-purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none" />
+                  </svg>
+                </div>
+                <span class="font-display text-lg font-medium text-rich-purple italic">1</span>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <h3 class="font-sans text-[32px] leading-tight font-semibold text-rich-purple">
+                  Smarter contrast
+                </h3>
+                <p class="font-sans text-2xl leading-snug font-normal text-rich-purple">
+                  Adapt colours and contrast to suit how you see
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-2.5">
+                <span class="inline-flex min-h-[34px] items-center rounded-[30px] border border-light-purple bg-light-pink px-2.5 py-1 text-xs font-semibold text-rich-purple sm:min-h-[40px] sm:px-3 sm:py-2 sm:text-base">
+                  High contrast
+                </span>
+
+                <span class="inline-flex min-h-[34px] items-center rounded-[30px] border border-light-purple bg-light-pink px-2.5 py-1 text-xs font-semibold text-rich-purple sm:min-h-[40px] sm:px-3 sm:py-2 sm:text-base">
+                  Colour filters
+                </span>
+              </div>
+            </article>
+
+            <article class="flex flex-col justify-between gap-5 rounded-2xl border border-light-purple/40 bg-white p-6 lg:min-h-[370px] lg:p-8">
+              <div class="flex items-center justify-between">
+                <div class="flex h-[55px] w-[55px] shrink-0 items-center justify-center rounded-full bg-yellow text-rich-purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 5h6a4 4 0 0 1 4 4v10a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 5h-6a4 4 0 0 0-4 4v10a3 3 0 0 1 3-3h7z" />
+                  </svg>
+                </div>
+                <span class="font-display text-lg font-medium text-rich-purple italic">2</span>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <h3 class="font-sans text-[32px] leading-tight font-semibold text-rich-purple">
+                  Clearer reading
+                </h3>
+                <p class="font-sans text-2xl leading-snug font-normal text-rich-purple">
+                  Reshape text, spacing and scale for comfortable reading.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-2.5">
+                <span class="inline-flex min-h-[34px] items-center rounded-[30px] border border-light-purple bg-light-pink px-2.5 py-1 text-xs font-semibold text-rich-purple sm:min-h-[40px] sm:px-3 sm:py-2 sm:text-base">
+                  Larger text
+                </span>
+
+                <span class="inline-flex min-h-[34px] items-center rounded-[30px] border border-light-purple bg-light-pink px-2.5 py-1 text-xs font-semibold text-rich-purple sm:min-h-[40px] sm:px-3 sm:py-2 sm:text-base">
+                  Flexible spacing
+                </span>
+              </div>
+            </article>
+
+            <article class="flex flex-col justify-between gap-5 rounded-2xl border border-light-purple/40 bg-white p-6 lg:min-h-[370px] lg:p-8">
+              <div class="flex items-center justify-between">
+                <div class="flex h-[55px] w-[55px] shrink-0 items-center justify-center rounded-full bg-yellow text-rich-purple" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="4" fill="currentColor" stroke="none" />
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+                  </svg>
+                </div>
+                <span class="font-display text-lg font-medium text-rich-purple italic">3</span>
+              </div>
+
+              <div class="flex flex-col gap-3">
+                <h3 class="font-sans text-[32px] leading-tight font-semibold text-rich-purple">
+                  Gentler brightness
+                </h3>
+                <p class="font-sans text-2xl leading-snug font-normal text-rich-purple">
+                  Soften harsh pages and reduce glare for easier viewing.
+                </p>
+              </div>
+
+              <div class="flex flex-wrap gap-2.5">
+                <span class="inline-flex min-h-[34px] items-center rounded-[30px] border border-light-purple bg-light-pink px-2.5 py-1 text-xs font-semibold text-rich-purple sm:min-h-[40px] sm:px-3 sm:py-2 sm:text-base">
+                  Brightness control
+                </span>
+                <span class="inline-flex min-h-[34px] items-center rounded-[30px] border border-light-purple bg-light-pink px-2.5 py-1 text-xs font-semibold text-rich-purple sm:min-h-[40px] sm:px-3 sm:py-2 sm:text-base">
+                  Warmer tones
+                </span>
+              </div>
+            </article>
+          </div>
+
+          <div class="grid gap-0 lg:grid-cols-[830fr_506fr] lg:gap-6">
+            <article class="flex flex-col items-start justify-between bg-rich-purple text-white gap-6 rounded-t-[25px] rounded-b-none p-8 lg:min-h-[630px] lg:rounded-[25px] lg:p-16">
+              <span class="inline-flex items-center rounded-[20px] border-2 border-purple-grad-3 px-2.5 py-2.5 text-base font-extrabold tracking-[4px] text-white uppercase">
+                5 minutes &middot; online
+              </span>
+
+              <div class="flex flex-col gap-6">
+                <h2 class="font-display text-4xl leading-tight font-extrabold text-white lg:text-[64px]">
+                  Not sure what<br class="hidden sm:block" /> your eyes need?
+                </h2>
+
+                <p class="max-w-[503px] text-xl leading-snug font-medium text-white lg:text-2xl">
+                  Take our simple vision check. We&rsquo;ll help you understand how you see and suggest tools that may help.
+                </p>
+              </div>
+
+              <a href="#" class="inline-flex min-h-[55px] items-center justify-center rounded-full bg-white px-7 py-3 text-base font-semibold text-rich-purple no-underline hover:bg-cream">
+                Start your free check &rarr;
+              </a>
+            </article>
+
+            <article class="flex flex-col items-start justify-between bg-yellow text-rich-purple gap-6 rounded-t-none rounded-b-[25px] p-8 lg:min-h-[630px] lg:rounded-[25px] lg:p-16">
+              <span class="inline-flex items-center rounded-[20px] border-2 border-rich-purple px-2.5 py-2.5 text-base font-extrabold tracking-[2px] text-rich-purple uppercase">
+                At home &middot; delivered free
+              </span>
+
+              <div class="flex flex-col gap-6">
+                <h2 class="font-display text-4xl leading-tight font-extrabold text-rich-purple lg:text-[64px]">
+                  Prefer to<br class="hidden sm:block" /> test<br class="hidden sm:block" /> at home?
+                </h2>
+
+                <p class="text-xl leading-snug font-medium text-rich-purple lg:text-2xl">
+                  Request a self-testing kit, with clear step-by-step guidance and everything you need included.
+                </p>
+              </div>
+
+              <a href="#" class="inline-flex items-center gap-2 border-b-2 border-rich-purple pb-1 text-xl font-bold text-rich-purple no-underline hover:opacity-80">
+                Order now &rarr;
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
     </main>
-
-    <section class="bg-beige">
-  <div class="mx-auto max-w-[1440px] px-size-4 py-size-7 lg:px-size-7">
-    <div class="grid gap-size-5 lg:grid-cols-2 lg:items-end lg:gap-size-7">
-      <div class="flex flex-col gap-size-3">
-        <p class="font-display text-sm font-medium tracking-widest text-rich-purple uppercase">
-          One web. Your way
-        </p>
-
-        <h2 class="font-display text-4xl leading-tight font-bold text-rich-purple lg:text-5xl">
-          The web should<br /> work for
-          <span class="font-semibold text-purple-grad italic">
-            every
-          </span>
-
-          <br /> pair of eyes
-        </h2>
-      </div>
-
-      <div class="flex flex-col items-start gap-size-3 lg:pb-1">
-        <p class="max-w-lg text-base leading-relaxed text-rich-purple">
-          Visual impairments are personal. Your way of seeing should be, too. A New Light gives you simple tools to make the web feel right &mdash; on any site, at any time.
-        </p>
-
-        <a href="#" class="font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
-          Why we built A New Light &rarr;
+    
+    <footer class="rounded-t-[20px] bg-rich-purple text-white md:rounded-none">
+      <div class="mx-auto flex min-h-[112px] max-w-[1440px] flex-row items-center justify-between gap-3 px-4 py-4 md:px-16 md:py-2.5">
+        <a href="index.html" class="font-display text-center text-2xl leading-tight font-semibold text-white no-underline">
+          A New<br />Light
         </a>
+
+        <p class="font-sans text-base font-medium text-white">
+          Making the digital world clearer, one page at a time
+        </p>
+
+        <nav aria-label="Footer" class="flex shrink-0 flex-col items-start gap-1 text-xs font-medium md:flex-row md:items-center md:gap-6 md:text-sm">
+          <a href="#" class="text-white no-underline hover:underline hover:underline-offset-4">
+            Privacy
+          </a>
+          <a href="#" class="text-white no-underline hover:underline hover:underline-offset-4">
+            Accessibility
+          </a>
+          <a href="#" class="text-white no-underline hover:underline hover:underline-offset-4">
+            Contact
+          </a>
+        </nav>
       </div>
-    </div>
-  </div>
-</section>
+    </footer>
 
     <script>
       const toggle = document.getElementById("nav-toggle");
@@ -291,6 +568,15 @@
           panel.classList.remove("flex");
           toggle.focus();
         }
+      });
+    
+      const darkToggle = document.getElementById("dark-mode-toggle");
+      const darkLabel = document.getElementById("dark-mode-label");
+
+      darkToggle.addEventListener("click", () => {
+        const isDark = document.documentElement.classList.toggle("dark");
+        darkToggle.setAttribute("aria-pressed", String(isDark));
+        darkLabel.textContent = isDark ? "Light mode" : "Dark mode";
       });
     </script>
   </body>

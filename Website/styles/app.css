@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@custom-variant dark ([data-theme="dark"] &);
+@custom-variant dark (&:where(.dark, .dark *));
 
 @theme {
 --font-display: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
@@ -35,7 +35,7 @@
 --spacing-size-8: 8rem;
 }
 
-[data-theme="dark"] {
+.dark{
 --color-white:           #121212;
 --color-black:           #ffffff;
 --color-standout-orange: #edb245;
