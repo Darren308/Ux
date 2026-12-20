@@ -1,0 +1,297 @@
+<html lang="en-IE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Process - A New Light</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/app.css" />
+  </head>
+
+  <body class="bg-cream font-sans leading-relaxed text-black">
+    <a class="skip-link" href="#main">
+      Skip to main content
+    </a>
+
+    <header class="relative bg-beige">
+      <div class="mx-auto flex min-h-[90px] max-w-[1440px] items-center justify-between px-size-6 py-size-3 lg:px-size-7">
+        <button type="button" id="nav-toggle" aria-expanded="false" aria-controls="nav-panel" class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded border-(length:--rule) border-rich-purple text-rich-purple hover:bg-cream lg:hidden">
+          <span class="sr-only">Toggle menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" class="h-5 w-5" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+        <a href="index.html" class="flex items-center gap-2 font-display text-2xl leading-tight font-semibold text-rich-purple no-underline lg:order-first">
+          <img src="images/logo.png" alt="" width="60" height="60" />
+          <span class="text-center">
+            A New<br class="hidden lg:inline" /> Light
+          </span>
+        </a>
+
+        <nav id="nav-panel" aria-label="Primary" class="absolute top-full right-0 left-0 z-50 hidden flex-col border-t-(length:--rule) border-light-purple bg-beige shadow-lg lg:static lg:flex lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none">
+          <div class="flex flex-col gap-4 border-b border-rich-purple/30 px-6 py-5 lg:flex-row lg:items-center lg:gap-6 lg:border-0 lg:p-0">
+            <a href="index.html" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:hidden">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="currentColor" aria-hidden="true">
+                <path d="M12 3l9 8h-3v9h-5v-6h-2v6H6v-9H3l9-8z" />
+              </svg>
+
+              <span>
+                Home
+              </span>
+            </a>
+
+            <button type="button" id="dark-mode-toggle" aria-pressed="false" class="inline-flex h-10 cursor-pointer items-center gap-2 rounded-full border-(length:--rule) border-rich-purple bg-cream px-4 text-sm font-semibold text-rich-purple hover:bg-yellow">
+              <span id="dark-mode-label">
+                Dark mode
+              </span>
+            </button>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:gap-0 lg:py-1 lg:text-base lg:font-semibold">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0 lg:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="9" r="3" />
+                <path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5" />
+                <path d="M15 6h5v4h-3l-2 2V6z" />
+              </svg>
+
+              <span>
+                Ask an Expert
+              </span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:gap-0 lg:py-1 lg:text-base lg:font-semibold">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0 lg:hidden" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="4" width="12" height="16" rx="2" />
+                <path d="M9 4h6v2H9zM9 10h6M9 14h6" />
+              </svg>
+
+              <span>
+                Personal Testing Kit
+              </span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:hidden">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
+              </svg>
+
+              <span>
+                You
+              </span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:hidden">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h16l-1.5 9h-13L4 10z" />
+                <path d="M9 10l2-5M15 10l-2-5" />
+              </svg>
+
+              <span>
+                Your Orders
+              </span>
+            </a>
+          </div>
+
+          <div class="flex flex-col gap-4 px-6 py-5 lg:hidden">
+            <p class="text-lg font-semibold text-rich-purple">
+              Explore
+            </p>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="9" r="3" />
+                <path d="M4 19c0-2.8 2.2-5 5-5s5 2.2 5 5" />
+                <path d="M15 6h5v4h-3l-2 2V6z" />
+              </svg>
+
+              <span>
+                Our Users
+              </span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="4" width="12" height="16" rx="2" />
+                <path d="M9 4h6v2H9zM9 10h6M9 14h6" />
+              </svg>
+
+              <span>
+                Font
+              </span>
+            </a>
+
+            <a href="#" class="flex items-center gap-4 text-lg font-medium text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em]">
+              <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="currentColor" aria-hidden="true">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6" />
+              </svg>
+              
+              <span>
+                Colour Blindness
+              </span>
+            </a>
+          </div>
+
+          <a href="#" class="hidden py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:inline">
+            Book a Test
+          </a>
+
+          <a href="#" class="hidden py-1 text-base font-semibold text-rich-purple no-underline hover:underline hover:decoration-purple-2 hover:decoration-[0.15em] hover:underline-offset-[0.2em] lg:inline">
+            About
+          </a>
+
+          <a href="process.html" class="btn hidden w-fit bg-purple-grad text-base font-semibold text-on-dark hover:bg-rich-purple hover:text-on-dark active:bg-purple-2 lg:inline-flex">
+            Get the Extension &rarr;
+          </a>
+        </nav>
+      </div>
+    </header>
+
+
+
+
+
+
+
+
+
+
+
+
+    <main id="main" class="bg-cream px-6 py-12">
+      <div class="mx-auto flex max-w-3xl flex-col gap-10">
+        <h1 class="text-center font-display text-4xl font-bold text-rich-purple">
+          Process
+        </h1>
+
+        <p class="text-base text-rich-purple">
+          In the first week, I decided to choose the theme of 'Colour Deficiency'.
+        </p>
+
+        <p class="text-base text-rich-purple">
+          In the second week I went on the internet to have a look at websites that might be a struggle for colour deficient users. This led me to Iarnród Éireann. This is Irish Rail. I went through the entire flow of what a regular user would go through when booking and selecting seats and their travel. I Pointed out key areas that a deficient user might struggle to use or see. One factor that shocked me was that Iarnród Éireann already know about the seat selection issue and are in contact with the publishers to resolve this.
+        </p>
+
+        <img src="images/Colour_Blind_Awareness.png" alt="Process image 1" class="mx-auto w-full" />
+        <img src="images/Iarnród_Éireann.png" alt="Process image 1" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In the third week. I gathered information about colour deficiency and colour deficient people and put this into an Excel Spreadsheet. This spreadsheet has it layed out as I can categorise the evidence to put onto Figma. <br/> 
+          Also (on the right of the evidence log), I conducted an in person survey about their life with their condition and how it has impacted their life.
+        </p>
+
+        <img src="images/Excel.png" alt="Process image 2" loading="lazy" class="mx-auto w-full" />
+        <img src="images/Evidence_log.png" alt="Process image 2" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In week four, I took the evidence from week three to make a persona. The persona of "Gavin", will help the future design of the website, as it is based on the user for Gavin. The persona was created with the evidence log and not other external factors
+        </p>
+
+        <img src="images/Gavin.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In week 5, I took one insight from the previous week and based 3 different questions about it. These questions would then be challenged to see if all user types could be satisfied. If not, the question is then changed to find what challenge the user is actually looking for
+        </p>
+
+        <img src="images/Question.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          Also in week 5, I started to see what Gavin's journey would look like when using an application. I did this by designing a journey map, a lens card and user flow, to visualise Gavin's experience
+        </p>
+
+        <img src="images/Flow.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In week 6, I started to design my own ideas using the Crazy 8's. An idea to create 8 ideas and then to eliminate ideas that might not be beneficial to the user, in this case Gavin.
+        </p>
+
+        <img src="images/Sketch.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In week 7, I went back onto the internet to find visual ideas of what a web page might look like, such as Samsung or Microsoft. I took them and their colours and made them variables into Figma and then stared to design my own elements.
+        </p>
+
+        <img src="images/Visual.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <img src="images/Personal.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In week 8, I finalised my web page design. I asked Figma Make to design the website, but all colours and typography and the extension was my personal idea. Just for the design. <br />
+          I also created a mobile version of this, that is available for users without a computer. The mobile version has a burger menu instead of the nav, as the full nav would not fit at the top of the screen. 
+        </p>
+
+        <img src="images/Inital_design.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          In week 9, I finalised the design and added a dark mode to the web page. The colours were contrast checked using the 'WebAIM: Contrast Checker'. This makes sure that a background colour doesn't make the top element or text not readable or not clear enough for the user. This was used for the light theme and dark theme of the page
+        </p>
+
+        <img src="images/dark.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+        <p class="text-base text-rich-purple">
+          Also for the page, I added a process flow for each of the case scenarios such as 'Ordering a testing kit', 'Contacting an expert' or 'booking a test (at the users nearest clinic)'.
+        </p>
+
+        <img src="images/Form.png" alt="Process image 3" loading="lazy" class="mx-auto w-full" />
+
+      </div>
+    </main>
+
+    <footer class="rounded-t-[20px] bg-rich-purple text-white md:rounded-none">
+      <div class="mx-auto flex min-h-[112px] max-w-[1440px] flex-row items-center justify-between gap-3 px-4 py-4 md:px-16 md:py-2.5">
+        <a href="index.html" class="font-display text-center text-2xl leading-tight font-semibold text-white no-underline">
+          A New<br />Light
+        </a>
+
+        <p class="font-sans text-base font-medium text-white">
+          Making the digital world clearer, one page at a time
+        </p>
+
+        <nav aria-label="Footer" class="flex shrink-0 flex-col items-start gap-1 text-xs font-medium md:flex-row md:items-center md:gap-6 md:text-sm">
+          <a href="#" class="text-white no-underline hover:underline hover:underline-offset-4">
+            Privacy
+          </a>
+          <a href="#" class="text-white no-underline hover:underline hover:underline-offset-4">
+            Accessibility
+          </a>
+          <a href="#" class="text-white no-underline hover:underline hover:underline-offset-4">
+            Contact
+          </a>
+        </nav>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.getElementById("nav-toggle");
+      const panel = document.getElementById("nav-panel");
+
+      toggle.addEventListener("click", () => {
+        const isOpen = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!isOpen));
+        panel.classList.toggle("hidden", isOpen);
+        panel.classList.toggle("flex", !isOpen);
+      });
+
+      panel.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          toggle.setAttribute("aria-expanded", "false");
+          panel.classList.add("hidden");
+          panel.classList.remove("flex");
+          toggle.focus();
+        }
+      });
+
+      const darkToggle = document.getElementById("dark-mode-toggle");
+      const darkLabel = document.getElementById("dark-mode-label");
+
+      darkToggle.addEventListener("click", () => {
+        const isDark = document.documentElement.classList.toggle("dark");
+        darkToggle.setAttribute("aria-pressed", String(isDark));
+        darkLabel.textContent = isDark ? "Light mode" : "Dark mode";
+      });
+    </script>
+  </body>
+</html>
