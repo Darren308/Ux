@@ -1,38 +1,79 @@
 @import "tailwindcss";
 
+@custom-variant dark ([data-theme="dark"] &);
+
 @theme {
-   --color-                 *:initial;
-   --color-White:            #FFFFFF;
-   --color-Black:            #000000;
-   --color-Hyper-Blue:       #0F6FCF;
-   --color-Sky-Blue:         #0077FF;
-   --color-Standout-Orange:  #FFA500;
-   --color-Dark-Navy-1:      #0B1338;
-   --color-Navy-2:           #1A2155;
-   --color-Navy-3:           #2C3771;
-   --color-Navy-4:           #1C1945;
-   --color-Purple:           #6C207C;
-   --color-Rich-Purple:      #2E003F;
-   --color-Light-Hyper-Blue: #60CCFE;
-   --color-Cream:            #DED5CB;
-   --color-Beige:            #F5F0EA;
-   --color-Yellow:           #EEBF10;
-   --color-Grey:             #565656;
-   --color-Green:            #69A267;
-   --color-Red:              #A26769;
+--font-display: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+--font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 
-   --spacing-1: 0.25rem;
-   --spacing-2: 0.5rem;
-   --spacing-3: 0.75rem;
-   --spacing-4: 1rem;
-   --spacing-5: 1.5rem;
-   --spacing-6: 2rem;
-   --spacing-7: 4rem;
-   --spacing-8: 8rem;
+--color-white:           #ffffff;
+--color-black:           #000000;
+--color-standout-orange: #ffa500;
+--color-cream:           #ded5cb;
+--color-yellow:          #eebf10;
+--color-purple-grad:     #6c207c;
+--color-rich-purple:     #2e003f;
+--color-grey:            #565656;
+--color-purple-2:        #661e76;
+--color-beige:           #f5f0ea;
+--color-royal-green:     #69a267;
+--color-royal-red:       #a26769;
+--color-card-white:      #faf8f6;
+--color-light-pink:      #f2edef;
+--color-light-purple:    #d8c4d8;
 
-   --text-h1: 4rem;
-   --text-h2: 3rem;
-   --text-h3: 2rem;
-   --text-h4: 1.5rem;
-   --text-h5: 1rem;
+--color-on-light:        #2e003f;
+--color-on-dark:         #faf8f6;
+
+--spacing-size-1: 0.25rem;
+--spacing-size-2: 0.5rem;
+--spacing-size-3: 0.75rem;
+--spacing-size-4: 1rem;
+--spacing-size-5: 1.5rem;
+--spacing-size-6: 2rem;
+--spacing-size-7: 4rem;
+--spacing-size-8: 8rem;
+}
+
+[data-theme="dark"] {
+--color-white:           #121212;
+--color-black:           #ffffff;
+--color-standout-orange: #edb245;
+--color-cream:           #1a161d;
+--color-yellow:          #661e76;
+--color-purple-grad:     #c882e6;
+--color-rich-purple:     #e2dbe4;
+--color-grey:            #9e9e9e;
+--color-purple-2:        #c882e6;
+--color-beige:           #121212;
+--color-royal-green:     #85c483;
+--color-royal-red:       #c98a8c;
+--color-card-white:      #661e76;
+--color-light-pink:      #1a1519;
+--color-light-purple:    #d8c4d8;
+}
+
+:root {
+--rule: 1.5px;
+}
+
+@layer base {
+:focus-visible {
+   outline: 3px solid var(--color-purple-2);
+   outline-offset: 3px;
+}
+}
+
+@layer components {
+.skip-link {
+   @apply absolute top-0 left-[-9999px] z-100 border-(length:--rule) border-rich-purple bg-yellow px-4 py-2 font-bold text-on-light;
+}
+
+.skip-link:focus {
+   @apply top-4 left-4;
+}
+
+.btn {
+   @apply inline-flex cursor-pointer items-center gap-2 rounded-full border-(length:--rule) border-transparent px-6 py-2.5 font-display font-bold no-underline transition-colors duration-120 motion-reduce:transition-none;
+}
 }
